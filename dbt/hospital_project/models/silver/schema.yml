@@ -1,0 +1,54 @@
+version: 2
+
+models:
+  - name: patients
+    description: "Silver patients table - SCD2 history (Patient dimension)"
+    columns:
+      - name: patient_id
+        tests:
+          - not_null
+          - unique
+      - name: valid_from
+        tests:
+          - not_null
+      - name: is_current
+        tests:
+          - not_null
+
+  - name: doctors
+    description: "Silver doctors table - SCD2 history (Doctor dimension)"
+    columns:
+      - name: doctor_id
+        tests:
+          - not_null
+          - unique
+      - name: valid_from
+        tests:
+          - not_null
+      - name: is_current
+        tests:
+          - not_null
+
+  - name: admissions
+    description: "Silver admissions (fact) - incremental append-only"
+    columns:
+      - name: admission_id
+        tests:
+          - not_null
+          - unique
+
+  - name: vitals
+    description: "Silver vitals (fact) - incremental append-only"
+    columns:
+      - name: vital_id
+        tests:
+          - not_null
+          - unique
+
+  - name: procedures
+    description: "Silver procedures (fact) - incremental append-only"
+    columns:
+      - name: procedure_id
+        tests:
+          - not_null
+          - unique

@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: procedures_per_patient
+    description: "Aggregated procedure counts and total cost per patient"
+    columns:
+      - name: patient_id
+        tests:
+          - not_null
+          - unique
+      - name: total_cost
+        tests:
+          - not_null
+      - name: total_procedures
+        tests:
+          - not_null
+
+  - name: procedures_per_department
+    description: "Most common procedures per department"
+    columns:
+      - name: department_id
+        tests:
+          - not_null
+      - name: procedure_type
+        tests:
+          - not_null
+      - name: procedure_count
+        tests:
+          - not_null
+
+  - name: procedure_trends
+    description: "Monthly procedure frequency trends"
+    columns:
+      - name: month
+        tests:
+          - not_null
+      - name: procedure_type
+        tests:
+          - not_null
+      - name: procedure_count
+        tests:
+          - not_null

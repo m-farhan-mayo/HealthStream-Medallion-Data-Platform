@@ -1,0 +1,165 @@
+services:
+  # ---------------------
+  # Zookeeper
+  # ---------------------
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.5.0
+    container_name: zookeeper
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+    ports:
+      - "2181:2181"
+    healthcheck:
+      test: ["CMD", "echo", "ruok", "|", "nc", "localhost", "2181"]
+      interval: 5s
+      retries: 10
+      timeout: 5s
+
+  # ---------------------
+  # Kafka
+  # ---------------------
+  kafka:
+    image: confluentinc/cp-kafka:7.5.0
+    container_name: kafka
+    depends_on:
+      zookeeper:
+        condition: service_healthy
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    ports:
+      - "9092:9092"
+    healthcheck:
+      test: ["CMD", "kafka-topics", "--bootstrap-server", "kafka:9092", "--list"]
+      interval: 10s
+      retries: 10
+      timeout: 5s
+
+  # ---------------------
+  # PostgreSQL
+  # ---------------------
+  postgres:
+    image: postgres:15
+    container_name: postgres
+    restart: always
+    environment:
+      POSTGRES_USER: {USER}
+      POSTGRES_PASSWORD: {PASS}
+      POSTGRES_DB: {DB}
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./postgres/data:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hospital_user -d hospital_db"]
+      interval: 5s
+      retries: 10
+      timeout: 5s
+
+  # ---------------------
+  # pgAdmin
+  # ---------------------
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: {EMAIL}
+      PGADMIN_DEFAULT_PASSWORD: {PASS}
+    ports:
+      - "5050:80"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./pgadmin-data:/var/lib/pgadmin
+
+  # ---------------------
+  # Kafka Producer
+  # ---------------------
+  producer:
+    build: ./kafka/producer
+    container_name: producer
+    depends_on:
+      kafka:
+        condition: service_healthy
+    environment:
+      BOOTSTRAP_SERVER: kafka:9092
+
+  # ---------------------
+  # Kafka Consumer
+  # ---------------------
+  consumer:
+    build: ./kafka/consumer
+    container_name: consumer
+    depends_on:
+      kafka:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+    environment:
+      BOOTSTRAP_SERVER: kafka:9092
+      POSTGRES_HOST: postgres
+      POSTGRES_USER: {USER}
+      POSTGRES_PASSWORD: {PASS}
+      POSTGRES_DB: {DB}
+
+  # ---------------------
+  # Airflow Webserver
+  # ---------------------
+  airflow-webserver:
+    build: ./airflow
+    container_name: airflow-webserver
+    restart: always
+    command: webserver
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://hospital_user:hospital_pass@postgres:5432/hospital_db
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+    ports:
+      - "8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+    - ./airflow/dags:/opt/airflow/dags      # <-- ADD THIS
+    - ./airflow/logs:/opt/airflow/logs
+    - ./airflow/plugins:/opt/airflow/plugins
+
+  # ---------------------
+  # Airflow Scheduler
+  # ---------------------
+  airflow-scheduler:
+    build: ./airflow
+    container_name: airflow-scheduler
+    restart: always
+    command: scheduler
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://hospital_user:hospital_pass@postgres:5432/hospital_db
+    depends_on:
+      airflow-webserver:
+        condition: service_started
+      postgres:
+        condition: service_healthy
+    volumes:
+    - ./airflow/dags:/opt/airflow/dags      # <-- ADD THIS
+    - ./airflow/logs:/opt/airflow/logs
+    - ./airflow/plugins:/opt/airflow/plugins
+
+  # ---------------------
+  # dbt
+  # ---------------------
+  dbt:
+    build: ./dbt
+    container_name: dbt
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./dbt/hospital_project:/usr/app/dbt
+      - ./dbt/profiles.yml:/root/.dbt/profiles.yml
+    command: tail -f /dev/null

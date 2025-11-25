@@ -1,0 +1,284 @@
+[2025-11-25T13:40:04.648+0000] {processor.py:161} INFO - Started process (PID=166) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:40:04.651+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:40:04.653+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:04.653+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:40:04.748+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:40:06.428+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:06.427+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:dbt_orchestration_dag
+[2025-11-25T13:40:06.489+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:06.488+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:dbt_orchestration_dag
+[2025-11-25T13:40:06.539+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:06.538+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:dbt_orchestration_dag
+[2025-11-25T13:40:06.539+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:06.539+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:40:06.607+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:06.607+0000] {dag.py:3058} INFO - Creating ORM DAG for dbt_orchestration_dag
+[2025-11-25T13:40:06.636+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:06.635+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-24 00:00:00+00:00, run_after=2025-11-25 00:00:00+00:00
+[2025-11-25T13:40:06.730+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 2.091 seconds
+[2025-11-25T13:40:37.010+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:40:37.014+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:40:37.018+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:37.017+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:40:37.071+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:40:37.217+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:37.217+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:40:37.305+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:40:37.304+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-24 00:00:00+00:00, run_after=2025-11-25 00:00:00+00:00
+[2025-11-25T13:40:37.494+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.495 seconds
+[2025-11-25T13:41:07.648+0000] {processor.py:161} INFO - Started process (PID=177) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:41:07.651+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:41:07.654+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:41:07.653+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:41:07.690+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:41:07.771+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:41:07.771+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:41:07.824+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:41:07.824+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-24 00:00:00+00:00, run_after=2025-11-25 00:00:00+00:00
+[2025-11-25T13:41:07.936+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.298 seconds
+[2025-11-25T13:41:38.239+0000] {processor.py:161} INFO - Started process (PID=188) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:41:38.240+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:41:38.242+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:41:38.241+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:41:38.271+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:41:38.365+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:41:38.365+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:41:38.427+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:41:38.426+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:41:38.531+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.297 seconds
+[2025-11-25T13:42:08.738+0000] {processor.py:161} INFO - Started process (PID=193) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:42:08.749+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:42:08.753+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:42:08.752+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:42:08.813+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:42:08.947+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:42:08.946+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:42:09.027+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:42:09.026+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:42:09.141+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.421 seconds
+[2025-11-25T13:42:39.596+0000] {processor.py:161} INFO - Started process (PID=198) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:42:39.599+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:42:39.601+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:42:39.600+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:42:39.645+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:42:39.750+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:42:39.750+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:42:39.807+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:42:39.807+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:42:39.894+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.305 seconds
+[2025-11-25T13:43:10.289+0000] {processor.py:161} INFO - Started process (PID=203) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:43:10.293+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:43:10.296+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:43:10.295+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:43:10.376+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:43:10.483+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:43:10.482+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:43:10.549+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:43:10.549+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:43:10.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.383 seconds
+[2025-11-25T13:43:40.998+0000] {processor.py:161} INFO - Started process (PID=208) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:43:41.002+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:43:41.006+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:43:41.005+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:43:41.069+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:43:41.204+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:43:41.203+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:43:41.305+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:43:41.304+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:43:41.415+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.435 seconds
+[2025-11-25T13:44:11.882+0000] {processor.py:161} INFO - Started process (PID=213) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:44:11.886+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:44:11.889+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:44:11.888+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:44:11.944+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:44:12.110+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:44:12.109+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:44:12.154+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:44:12.154+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:44:12.254+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.382 seconds
+[2025-11-25T13:44:42.651+0000] {processor.py:161} INFO - Started process (PID=218) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:44:42.653+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:44:42.656+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:44:42.655+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:44:42.719+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:44:42.844+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:44:42.843+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:44:42.984+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:44:42.983+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:44:43.132+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.489 seconds
+[2025-11-25T13:45:13.743+0000] {processor.py:161} INFO - Started process (PID=223) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:45:13.746+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:45:13.750+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:45:13.749+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:45:13.819+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:45:13.966+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:45:13.966+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:45:14.010+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:45:14.009+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:45:14.120+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.389 seconds
+[2025-11-25T13:45:44.277+0000] {processor.py:161} INFO - Started process (PID=228) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:45:44.279+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:45:44.281+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:45:44.281+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:45:44.331+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:45:44.422+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:45:44.422+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:45:44.476+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:45:44.475+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:45:44.564+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.293 seconds
+[2025-11-25T13:46:14.869+0000] {processor.py:161} INFO - Started process (PID=233) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:46:14.870+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:46:14.872+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:46:14.871+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:46:14.912+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:46:15.004+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:46:15.003+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:46:15.066+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:46:15.066+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:46:15.484+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.620 seconds
+[2025-11-25T13:46:46.108+0000] {processor.py:161} INFO - Started process (PID=244) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:46:46.114+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:46:46.118+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:46:46.116+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:46:46.226+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:46:46.519+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:46:46.518+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:46:46.664+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:46:46.663+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:46:46.797+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.713 seconds
+[2025-11-25T13:47:17.191+0000] {processor.py:161} INFO - Started process (PID=249) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:47:17.192+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:47:17.194+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:47:17.194+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:47:17.243+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:47:17.350+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:47:17.350+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:47:17.420+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:47:17.420+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:47:17.530+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.344 seconds
+[2025-11-25T13:47:47.974+0000] {processor.py:161} INFO - Started process (PID=254) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:47:47.976+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:47:47.979+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:47:47.978+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:47:48.029+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:47:48.129+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:47:48.128+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:47:48.198+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:47:48.197+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:47:48.296+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.330 seconds
+[2025-11-25T13:48:18.525+0000] {processor.py:161} INFO - Started process (PID=259) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:48:18.527+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:48:18.529+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:48:18.529+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:48:18.567+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:48:18.680+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:48:18.680+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:48:18.756+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:48:18.755+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:48:18.907+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.388 seconds
+[2025-11-25T13:48:49.138+0000] {processor.py:161} INFO - Started process (PID=264) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:48:49.143+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:48:49.147+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:48:49.146+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:48:49.242+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:48:49.385+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:48:49.384+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:48:49.464+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:48:49.463+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:48:49.558+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.437 seconds
+[2025-11-25T13:49:19.893+0000] {processor.py:161} INFO - Started process (PID=269) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:49:19.896+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:49:19.899+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:49:19.898+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:49:19.967+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:49:20.120+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:49:20.120+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:49:20.206+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:49:20.206+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:49:20.316+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.433 seconds
+[2025-11-25T13:49:50.822+0000] {processor.py:161} INFO - Started process (PID=274) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:49:50.824+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:49:50.826+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:49:50.826+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:49:50.882+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:49:50.994+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:49:50.994+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:49:51.060+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:49:51.059+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:49:51.202+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.389 seconds
+[2025-11-25T13:50:21.723+0000] {processor.py:161} INFO - Started process (PID=279) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:50:21.730+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:50:21.736+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:50:21.735+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:50:21.866+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:50:22.226+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:50:22.225+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:50:22.438+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:50:22.438+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:50:22.682+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.970 seconds
+[2025-11-25T13:50:53.125+0000] {processor.py:161} INFO - Started process (PID=284) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:50:53.127+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:50:53.136+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:50:53.130+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:50:53.180+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:50:53.267+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:50:53.266+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:50:53.367+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:50:53.366+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:50:53.500+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.383 seconds
+[2025-11-25T13:51:23.968+0000] {processor.py:161} INFO - Started process (PID=289) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:51:23.970+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:51:23.972+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:51:23.972+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:51:24.016+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:51:24.112+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:51:24.112+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:51:24.183+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:51:24.182+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:51:24.291+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.329 seconds
+[2025-11-25T13:51:54.448+0000] {processor.py:161} INFO - Started process (PID=294) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:51:54.452+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:51:54.456+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:51:54.455+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:51:54.554+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:51:54.718+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:51:54.717+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:51:54.800+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:51:54.799+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:51:54.964+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.526 seconds
+[2025-11-25T13:52:25.195+0000] {processor.py:161} INFO - Started process (PID=299) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:52:25.201+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:52:25.206+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:52:25.205+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:52:25.320+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:52:26.071+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:52:26.070+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:52:26.381+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:52:26.380+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:52:26.758+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 1.586 seconds
+[2025-11-25T13:52:57.524+0000] {processor.py:161} INFO - Started process (PID=304) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:52:57.530+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:52:57.535+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:52:57.533+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:52:57.620+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:52:57.755+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:52:57.754+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:52:57.839+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:52:57.839+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:52:57.943+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.434 seconds
+[2025-11-25T13:53:28.272+0000] {processor.py:161} INFO - Started process (PID=309) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:53:28.275+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:53:28.278+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:53:28.277+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:53:28.334+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:53:28.430+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:53:28.430+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:53:28.511+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:53:28.511+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:53:28.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.397 seconds
+[2025-11-25T13:53:58.793+0000] {processor.py:161} INFO - Started process (PID=314) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:53:58.796+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:53:58.799+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:53:58.798+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:53:58.861+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:53:58.981+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:53:58.981+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:53:59.081+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:53:59.081+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:53:59.302+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.519 seconds
+[2025-11-25T13:54:29.511+0000] {processor.py:161} INFO - Started process (PID=319) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:54:29.513+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:54:29.515+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:54:29.514+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:54:29.549+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:54:29.644+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:54:29.644+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:54:29.743+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:54:29.743+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:54:30.220+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.715 seconds
+[2025-11-25T13:55:00.734+0000] {processor.py:161} INFO - Started process (PID=324) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:55:00.738+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:55:00.743+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:55:00.741+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:55:00.846+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:55:01.046+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:55:01.045+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:55:01.103+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:55:01.103+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:55:01.201+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.484 seconds
+[2025-11-25T13:55:31.657+0000] {processor.py:161} INFO - Started process (PID=329) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:55:31.659+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:55:31.662+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:55:31.661+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:55:31.716+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:55:31.877+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:55:31.876+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:55:31.949+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:55:31.949+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:55:32.081+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.433 seconds
+[2025-11-25T13:56:02.589+0000] {processor.py:161} INFO - Started process (PID=334) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:56:02.594+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:56:02.598+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:56:02.597+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:56:02.698+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:56:02.932+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:56:02.931+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:56:03.026+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:56:03.025+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:56:03.169+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.592 seconds
+[2025-11-25T13:56:33.430+0000] {processor.py:161} INFO - Started process (PID=339) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:56:33.432+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:56:33.435+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:56:33.434+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:56:33.491+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:56:33.618+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:56:33.618+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:56:33.716+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:56:33.716+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:56:33.846+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.423 seconds
+[2025-11-25T13:57:03.969+0000] {processor.py:161} INFO - Started process (PID=344) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:57:03.973+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:57:03.976+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:57:03.976+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:57:04.054+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:57:04.241+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:57:04.240+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:57:04.332+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:57:04.331+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:57:04.459+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.501 seconds
+[2025-11-25T13:57:34.667+0000] {processor.py:161} INFO - Started process (PID=349) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:57:34.673+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:57:34.679+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:57:34.677+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:57:34.766+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:57:34.908+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:57:34.908+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:57:34.989+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:57:34.988+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:57:35.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.521 seconds
+[2025-11-25T13:58:05.712+0000] {processor.py:161} INFO - Started process (PID=354) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:58:05.718+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:58:05.725+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:58:05.722+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:58:05.825+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:58:06.154+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:58:06.142+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:58:06.436+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:58:06.435+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:58:06.569+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.895 seconds
+[2025-11-25T13:58:37.090+0000] {processor.py:161} INFO - Started process (PID=359) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:58:37.095+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:58:37.099+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:58:37.098+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:58:37.190+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:58:37.254+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:58:37.254+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:58:37.305+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:58:37.305+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:58:37.455+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.378 seconds
+[2025-11-25T13:59:07.916+0000] {processor.py:161} INFO - Started process (PID=364) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:59:07.918+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:59:07.922+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:59:07.921+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:59:07.973+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:59:08.099+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:59:08.099+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:59:08.145+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:59:08.144+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:59:08.249+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.341 seconds
+[2025-11-25T13:59:38.457+0000] {processor.py:161} INFO - Started process (PID=369) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:59:38.460+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T13:59:38.463+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:59:38.462+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:59:38.526+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T13:59:38.641+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:59:38.640+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T13:59:38.682+0000] {logging_mixin.py:188} INFO - [2025-11-25T13:59:38.682+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T13:59:38.791+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.347 seconds
+[2025-11-25T14:00:09.552+0000] {processor.py:161} INFO - Started process (PID=374) to work on /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T14:00:09.555+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hospital_etl_dbt.py for tasks to queue
+[2025-11-25T14:00:09.558+0000] {logging_mixin.py:188} INFO - [2025-11-25T14:00:09.557+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T14:00:09.627+0000] {processor.py:840} INFO - DAG(s) 'dbt_orchestration_dag' retrieved from /opt/airflow/dags/hospital_etl_dbt.py
+[2025-11-25T14:00:09.780+0000] {logging_mixin.py:188} INFO - [2025-11-25T14:00:09.780+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-11-25T14:00:09.820+0000] {logging_mixin.py:188} INFO - [2025-11-25T14:00:09.819+0000] {dag.py:3823} INFO - Setting next_dagrun for dbt_orchestration_dag to 2025-11-25 00:00:00+00:00, run_after=2025-11-26 00:00:00+00:00
+[2025-11-25T14:00:09.967+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hospital_etl_dbt.py took 0.423 seconds

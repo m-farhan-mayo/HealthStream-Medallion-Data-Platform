@@ -1,0 +1,352 @@
+[0m10:56:54.204202 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235A21DC590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235A3E51A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235A3E51F90>]}
+
+
+============================== 10:56:54.291326 | 21c98867-3b1f-4bfe-9fcd-587eaadae626 ==============================
+[0m10:56:54.291326 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m10:56:54.292891 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt ', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'profiles_dir': 'd:\\Data-Engineering\\hospital-streaming\\dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m10:56:54.340811 [error] [MainThread]: Encountered an error:
+Runtime Error
+  dbt_project.yml does not parse to a dictionary
+[0m10:56:54.342804 [debug] [MainThread]: Command `cli deps` failed at 10:56:54.342569 after 0.20 seconds
+[0m10:56:54.343462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235A3B4C9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235A3AFF530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235A3B096A0>]}
+[0m10:56:54.344114 [debug] [MainThread]: Flushing usage events
+[0m10:56:56.340746 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:54:03.866426 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC48FDC590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC4AC51A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC4AC51F90>]}
+
+
+============================== 11:54:03.985816 | 500a197a-e4b4-46e2-bdc3-e52663c73c85 ==============================
+[0m11:54:03.985816 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m11:54:03.988588 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'd:\\Data-Engineering\\hospital-streaming\\dbt', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt ', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m11:54:04.053905 [error] [MainThread]: Encountered an error:
+Runtime Error
+  dbt_project.yml does not parse to a dictionary
+[0m11:54:04.057375 [debug] [MainThread]: Command `cli deps` failed at 11:54:04.056958 after 0.32 seconds
+[0m11:54:04.058684 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC4A9509D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC4A8FF530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CC4A9096A0>]}
+[0m11:54:04.059940 [debug] [MainThread]: Flushing usage events
+[0m11:54:06.411505 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:15:46.477171 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EF79DC590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EF9651A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EF9651F90>]}
+
+
+============================== 09:15:46.631841 | f063e39d-af56-4f55-9838-d520318e3b2b ==============================
+[0m09:15:46.631841 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m09:15:46.633185 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'd:\\Data-Engineering\\hospital-streaming\\dbt', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt ', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m09:15:46.663179 [error] [MainThread]: Encountered an error:
+Runtime Error
+  dbt_project.yml does not parse to a dictionary
+[0m09:15:46.665565 [debug] [MainThread]: Command `cli deps` failed at 09:15:46.665311 after 0.28 seconds
+[0m09:15:46.666208 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EF934C9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EF92FF530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020EF93096A0>]}
+[0m09:15:46.666836 [debug] [MainThread]: Flushing usage events
+[0m09:15:49.638929 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:27:37.351023 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002053D0DC590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002053EB55A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002053EB55F90>]}
+
+
+============================== 17:27:37.355706 | 34a36342-4187-4814-9630-4394437fe2c4 ==============================
+[0m17:27:37.355706 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m17:27:37.356292 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'd:\\Data-Engineering\\hospital-streaming - BackUp\\dbt', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt ', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'empty': 'None', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m17:27:37.358246 [error] [MainThread]: Encountered an error:
+Runtime Error
+  dbt_project.yml does not parse to a dictionary
+[0m17:27:37.359478 [debug] [MainThread]: Command `cli deps` failed at 17:27:37.359328 after 0.06 seconds
+[0m17:27:37.359894 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002053EA4C9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002053E7FF530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002053EA096A0>]}
+[0m17:27:37.360371 [debug] [MainThread]: Flushing usage events
+[0m17:27:39.131002 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:31:12.474286 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000218819E46E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002187EEBC7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002188365E0D0>]}
+
+
+============================== 23:31:12.597556 | ec06c051-c683-46d8-b1af-12ef3126238b ==============================
+[0m23:31:12.597556 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m23:31:12.599508 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt run --select silver', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'empty': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt'}
+[0m23:31:12.600969 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Data-Engineering\hospital-streaming - BackUp\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:31:12.604593 [debug] [MainThread]: Command `dbt run` failed at 23:31:12.604169 after 0.72 seconds
+[0m23:31:12.605725 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021883363100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000218836B5490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000218833019D0>]}
+[0m23:31:12.606686 [debug] [MainThread]: Flushing usage events
+[0m23:31:14.437064 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:33:18.612656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C695E46E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C669DC7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C6B25E0D0>]}
+
+
+============================== 23:33:18.635508 | 9f0e9670-deb3-4cef-ad59-aea0fd443456 ==============================
+[0m23:33:18.635508 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m23:33:18.638099 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt debug', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m23:33:19.438694 [info ] [MainThread]: dbt version: 1.11.0-b3
+[0m23:33:19.440025 [info ] [MainThread]: python version: 3.13.9
+[0m23:33:19.441085 [info ] [MainThread]: python path: C:\Users\Farhan MaYo\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe
+[0m23:33:19.442077 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m23:33:20.518645 [info ] [MainThread]: Using profiles dir at C:\Users\Farhan MaYo\.dbt
+[0m23:33:20.520233 [info ] [MainThread]: Using profiles.yml file at C:\Users\Farhan MaYo\.dbt\profiles.yml
+[0m23:33:20.521664 [info ] [MainThread]: Using dbt_project.yml file at D:\Data-Engineering\hospital-streaming - BackUp\dbt_project.yml
+[0m23:33:20.544714 [info ] [MainThread]: adapter type: postgres
+[0m23:33:20.546028 [info ] [MainThread]: adapter version: 1.9.1
+[0m23:33:20.547221 [info ] [MainThread]: Configuration:
+[0m23:33:20.548349 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:33:20.549609 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:33:20.550940 [info ] [MainThread]: Required dependencies:
+[0m23:33:20.552372 [debug] [MainThread]: Executing "git --help"
+[0m23:33:20.642311 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:33:20.643422 [debug] [MainThread]: STDERR: "b''"
+[0m23:33:20.644339 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:33:20.645840 [info ] [MainThread]: Connection:
+[0m23:33:20.647134 [info ] [MainThread]:   host: postgres
+[0m23:33:20.648317 [info ] [MainThread]:   port: 5432
+[0m23:33:20.649548 [info ] [MainThread]:   user: user
+[0m23:33:20.650858 [info ] [MainThread]:   database: fwh_db
+[0m23:33:20.652198 [info ] [MainThread]:   schema: bronze
+[0m23:33:20.653435 [info ] [MainThread]:   connect_timeout: 10
+[0m23:33:20.654783 [info ] [MainThread]:   role: None
+[0m23:33:20.656173 [info ] [MainThread]:   search_path: None
+[0m23:33:20.657660 [info ] [MainThread]:   keepalives_idle: 0
+[0m23:33:20.658995 [info ] [MainThread]:   sslmode: None
+[0m23:33:20.660189 [info ] [MainThread]:   sslcert: None
+[0m23:33:20.661343 [info ] [MainThread]:   sslkey: None
+[0m23:33:20.662668 [info ] [MainThread]:   sslrootcert: None
+[0m23:33:20.664569 [info ] [MainThread]:   application_name: dbt
+[0m23:33:20.665982 [info ] [MainThread]:   retries: 1
+[0m23:33:20.667942 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m23:33:21.759907 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m23:33:29.781534 [debug] [MainThread]: Using postgres connection "debug"
+[0m23:33:29.782211 [debug] [MainThread]: On debug: select 1 as id
+[0m23:33:29.782750 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:33:32.056013 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "postgres" to address: Name or service not known
+
+[0m23:33:34.343046 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m23:33:34.345817 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m23:33:34.348091 [debug] [MainThread]: On debug: No close available on handle
+[0m23:33:34.350174 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:33:34.405871 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:33:34.410670 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Data-Engineering\hospital-streaming - BackUp\dbt_project.yml> not found
+
+[0m23:33:34.450532 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "postgres" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:33:34.498735 [debug] [MainThread]: Command `dbt debug` failed at 23:33:34.497980 after 16.56 seconds
+[0m23:33:34.500667 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:33:34.502610 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C6B9550F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C6B728B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C6B35A030>]}
+[0m23:33:34.511527 [debug] [MainThread]: Flushing usage events
+[0m23:33:36.402149 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:35:20.307908 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001828E0E0590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001828B4BC910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001828F0B5A90>]}
+
+
+============================== 23:35:20.330979 | 98e91e6a-d645-4bb7-a726-e99517722196 ==============================
+[0m23:35:20.330979 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m23:35:20.334367 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt ', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'printer_width': '80', 'empty': 'None', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt'}
+[0m23:35:20.337709 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path d:\Data-Engineering\hospital-streaming - BackUp\kafka\consumer\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:35:20.343551 [debug] [MainThread]: Command `cli deps` failed at 23:35:20.342889 after 0.84 seconds
+[0m23:35:20.345503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001828FA52FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001828FBA5490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001828FA096A0>]}
+[0m23:35:20.348348 [debug] [MainThread]: Flushing usage events
+[0m23:35:20.500683 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000179E52D8590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000179E26BC910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000179E62B5A90>]}
+
+
+============================== 23:35:20.523895 | 724216f6-486e-4126-9740-d08d49c1f318 ==============================
+[0m23:35:20.523895 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m23:35:20.527007 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt ', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt'}
+[0m23:35:20.530280 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path d:\Data-Engineering\hospital-streaming - BackUp\kafka\consumer\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:35:20.538510 [debug] [MainThread]: Command `cli deps` failed at 23:35:20.537721 after 0.77 seconds
+[0m23:35:20.540747 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000179E6C4EFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000179E6DAD490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000179E6C096A0>]}
+[0m23:35:20.543023 [debug] [MainThread]: Flushing usage events
+[0m23:35:21.964550 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295808E46E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295FDDBC7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002958235E0D0>]}
+
+
+============================== 23:35:21.989124 | 5b58d212-c290-4b17-8942-166b843897de ==============================
+[0m23:35:21.989124 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m23:35:21.993734 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt debug', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m23:35:22.236794 [info ] [MainThread]: dbt version: 1.11.0-b3
+[0m23:35:22.272159 [info ] [MainThread]: python version: 3.13.9
+[0m23:35:22.305817 [info ] [MainThread]: python path: C:\Users\Farhan MaYo\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe
+[0m23:35:22.322242 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m23:35:22.950693 [info ] [MainThread]: Using profiles dir at C:\Users\Farhan MaYo\.dbt
+[0m23:35:22.971304 [info ] [MainThread]: Using profiles.yml file at C:\Users\Farhan MaYo\.dbt\profiles.yml
+[0m23:35:22.986540 [info ] [MainThread]: Using dbt_project.yml file at D:\Data-Engineering\hospital-streaming - BackUp\dbt_project.yml
+[0m23:35:23.025253 [info ] [MainThread]: adapter type: postgres
+[0m23:35:23.045869 [info ] [MainThread]: adapter version: 1.9.1
+[0m23:35:23.073406 [info ] [MainThread]: Configuration:
+[0m23:35:23.096663 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:35:23.130798 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:35:23.146936 [info ] [MainThread]: Required dependencies:
+[0m23:35:23.163401 [debug] [MainThread]: Executing "git --help"
+[0m23:35:23.407621 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:35:23.410336 [debug] [MainThread]: STDERR: "b''"
+[0m23:35:23.413018 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:35:23.418720 [info ] [MainThread]: Connection:
+[0m23:35:23.422910 [info ] [MainThread]:   host: postgres
+[0m23:35:23.427266 [info ] [MainThread]:   port: 5432
+[0m23:35:23.434279 [info ] [MainThread]:   user: user
+[0m23:35:23.443085 [info ] [MainThread]:   database: fwh_db
+[0m23:35:23.498623 [info ] [MainThread]:   schema: bronze
+[0m23:35:23.525384 [info ] [MainThread]:   connect_timeout: 10
+[0m23:35:23.561457 [info ] [MainThread]:   role: None
+[0m23:35:23.617036 [info ] [MainThread]:   search_path: None
+[0m23:35:23.630509 [info ] [MainThread]:   keepalives_idle: 0
+[0m23:35:23.636335 [info ] [MainThread]:   sslmode: None
+[0m23:35:23.647736 [info ] [MainThread]:   sslcert: None
+[0m23:35:23.650909 [info ] [MainThread]:   sslkey: None
+[0m23:35:23.658208 [info ] [MainThread]:   sslrootcert: None
+[0m23:35:23.660951 [info ] [MainThread]:   application_name: dbt
+[0m23:35:23.664928 [info ] [MainThread]:   retries: 1
+[0m23:35:23.699983 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m23:35:25.049598 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:35:25.059483 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:35:26.431598 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m23:35:26.925501 [debug] [MainThread]: Using postgres connection "debug"
+[0m23:35:26.928162 [debug] [MainThread]: On debug: select 1 as id
+[0m23:35:26.933834 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:35:29.341865 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "postgres" to address: Name or service not known
+
+[0m23:35:31.645176 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m23:35:31.647546 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m23:35:31.649440 [debug] [MainThread]: On debug: No close available on handle
+[0m23:35:31.650770 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:35:31.653243 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:35:31.655370 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Data-Engineering\hospital-streaming - BackUp\dbt_project.yml> not found
+
+[0m23:35:31.657968 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "postgres" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:35:31.667565 [debug] [MainThread]: Command `dbt debug` failed at 23:35:31.666835 after 10.34 seconds
+[0m23:35:31.669457 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:35:31.671448 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029582C550F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029582A28B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002958285A030>]}
+[0m23:35:31.673754 [debug] [MainThread]: Flushing usage events
+[0m23:35:40.361965 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:35:40.556153 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B04FEDC590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B04E3BC910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B050EB5A90>]}
+
+
+============================== 23:35:40.578294 | e5875374-3384-42d8-b2fe-4f6210122aba ==============================
+[0m23:35:40.578294 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m23:35:40.581642 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt ', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt'}
+[0m23:35:40.585290 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path d:\Data-Engineering\hospital-streaming - BackUp\dbt\dbt_packages\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:35:40.589754 [debug] [MainThread]: Command `cli deps` failed at 23:35:40.589231 after 0.48 seconds
+[0m23:35:40.591370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B05184EFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0519A9490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B0518096A0>]}
+[0m23:35:40.593475 [debug] [MainThread]: Flushing usage events
+[0m23:35:43.680355 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:35:44.965176 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A06D4DC590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A06A8BC910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A06E4B5A90>]}
+
+
+============================== 23:35:44.979496 | af1d8454-5532-42ca-844d-431e8e2787a5 ==============================
+[0m23:35:44.979496 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m23:35:44.982145 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt ', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt'}
+[0m23:35:44.984428 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path d:\Data-Engineering\hospital-streaming - BackUp\dbt\dbt_packages\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:35:44.988491 [debug] [MainThread]: Command `cli deps` failed at 23:35:44.987929 after 0.67 seconds
+[0m23:35:44.989996 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A06EE4EFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A06EFA5490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A06EE096A0>]}
+[0m23:35:44.991375 [debug] [MainThread]: Flushing usage events
+[0m23:35:47.217594 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:02:38.086071 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CACE7E46E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CACBBBC7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CAD045E0D0>]}
+
+
+============================== 10:02:38.108762 | 0808a298-d578-46d7-9030-f645397cc7ef ==============================
+[0m10:02:38.108762 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m10:02:38.110965 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m10:02:38.196707 [info ] [MainThread]: dbt version: 1.11.0-b3
+[0m10:02:38.198567 [info ] [MainThread]: python version: 3.13.9
+[0m10:02:38.201507 [info ] [MainThread]: python path: C:\Users\Farhan MaYo\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe
+[0m10:02:38.204588 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m10:02:38.491511 [info ] [MainThread]: Using profiles dir at C:\Users\Farhan MaYo\.dbt
+[0m10:02:38.492622 [info ] [MainThread]: Using profiles.yml file at C:\Users\Farhan MaYo\.dbt\profiles.yml
+[0m10:02:38.493608 [info ] [MainThread]: Using dbt_project.yml file at D:\Data-Engineering\hospital-streaming\dbt_project.yml
+[0m10:02:38.495484 [info ] [MainThread]: adapter type: postgres
+[0m10:02:38.496742 [info ] [MainThread]: adapter version: 1.9.1
+[0m10:02:38.498257 [info ] [MainThread]: Configuration:
+[0m10:02:38.499784 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:02:38.501175 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m10:02:38.502108 [info ] [MainThread]: Required dependencies:
+[0m10:02:38.504066 [debug] [MainThread]: Executing "git --help"
+[0m10:02:38.574763 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:02:38.575584 [debug] [MainThread]: STDERR: "b''"
+[0m10:02:38.576182 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:02:38.577141 [info ] [MainThread]: Connection:
+[0m10:02:38.577893 [info ] [MainThread]:   host: postgres
+[0m10:02:38.578653 [info ] [MainThread]:   port: 5432
+[0m10:02:38.579377 [info ] [MainThread]:   user: hospital_user
+[0m10:02:38.580042 [info ] [MainThread]:   database: hospital_db
+[0m10:02:38.580719 [info ] [MainThread]:   schema: silver
+[0m10:02:38.581358 [info ] [MainThread]:   connect_timeout: 10
+[0m10:02:38.582050 [info ] [MainThread]:   role: None
+[0m10:02:38.583111 [info ] [MainThread]:   search_path: None
+[0m10:02:38.586357 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:02:38.591117 [info ] [MainThread]:   sslmode: None
+[0m10:02:38.592720 [info ] [MainThread]:   sslcert: None
+[0m10:02:38.593974 [info ] [MainThread]:   sslkey: None
+[0m10:02:38.594717 [info ] [MainThread]:   sslrootcert: None
+[0m10:02:38.595535 [info ] [MainThread]:   application_name: dbt
+[0m10:02:38.596353 [info ] [MainThread]:   retries: 1
+[0m10:02:38.597901 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m10:02:39.495842 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:02:39.702255 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:02:39.703167 [debug] [MainThread]: On debug: select 1 as id
+[0m10:02:39.703838 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:02:41.977940 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "postgres" to address: Name or service not known
+
+[0m10:02:44.239576 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m10:02:44.240399 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m10:02:44.241378 [debug] [MainThread]: On debug: No close available on handle
+[0m10:02:44.242479 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m10:02:44.244250 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m10:02:44.245509 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Data-Engineering\hospital-streaming\dbt_project.yml> not found
+
+[0m10:02:44.246940 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "postgres" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m10:02:44.251467 [debug] [MainThread]: Command `dbt debug` failed at 10:02:44.250926 after 6.53 seconds
+[0m10:02:44.252548 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:02:44.254094 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CAD0B550F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CAD0928B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CAD055A030>]}
+[0m10:02:44.255757 [debug] [MainThread]: Flushing usage events
+[0m10:02:46.264708 [debug] [MainThread]: An error was encountered while trying to flush usage events

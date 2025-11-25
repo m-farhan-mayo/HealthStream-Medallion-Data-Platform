@@ -1,0 +1,12 @@
+hospital_project:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      user: hospital_user
+      password: hospital_pass
+      port: 5432
+      dbname: hospital_db
+      schema: silver   # Silver layer schema
+      threads: 1

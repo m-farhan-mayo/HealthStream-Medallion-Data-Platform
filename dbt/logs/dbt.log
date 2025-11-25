@@ -1,0 +1,52 @@
+[0m18:59:28.361896 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274DEBDC590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274DBFBC910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274DFBB5A90>]}
+
+
+============================== 18:59:28.378393 | 221eb6cc-b07c-4e1a-9247-c6ff9bb78635 ==============================
+[0m18:59:28.378393 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m18:59:28.380703 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt ', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'printer_width': '80', 'empty': 'None', 'use_experimental_parser': 'False', 'log_path': 'd:\\Data-Engineering\\hospital-streaming - BackUp\\dbt\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m18:59:28.366865 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FC47DC590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FC1BBC910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FC57B5A90>]}
+
+
+============================== 18:59:28.383362 | 11aeb7a7-37aa-4884-a424-4f8b5f2e039b ==============================
+[0m18:59:28.383362 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m18:59:28.385291 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt ', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'd:\\Data-Engineering\\hospital-streaming - BackUp\\dbt\\logs', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m18:59:28.427760 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9D0DC590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9A5BC910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9E0B5A90>]}
+
+
+============================== 18:59:28.446119 | 0694e5b9-a7df-4ccb-8829-312ce6a4b84b ==============================
+[0m18:59:28.446119 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m18:59:28.448697 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt ', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'log_path': 'd:\\Data-Engineering\\hospital-streaming - BackUp\\dbt\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt'}
+[0m18:59:28.571108 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020647ED8590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206462DC910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020648EB5A90>]}
+
+
+============================== 18:59:28.585687 | 7cf075ff-22fb-4987-b2bc-a755e39fd74e ==============================
+[0m18:59:28.585687 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m18:59:28.588053 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt ', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'log_cache_events': 'False', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': 'd:\\Data-Engineering\\hospital-streaming - BackUp\\dbt\\logs', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Farhan MaYo\\.dbt'}
+[0m18:59:29.311810 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '11aeb7a7-37aa-4884-a424-4f8b5f2e039b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FC4B52EA0>]}
+[0m18:59:29.328192 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '221eb6cc-b07c-4e1a-9247-c6ff9bb78635', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274DEF52EA0>]}
+[0m18:59:29.460801 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0694e5b9-a7df-4ccb-8829-312ce6a4b84b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9D652EA0>]}
+[0m18:59:29.476029 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m18:59:29.481221 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m18:59:29.486862 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m18:59:29.488012 [debug] [MainThread]: Command `cli deps` succeeded at 18:59:29.487351 after 1.63 seconds
+[0m18:59:29.490559 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FC610A7A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FC61097B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FC64F5050>]}
+[0m18:59:29.492845 [debug] [MainThread]: Flushing usage events
+[0m18:59:29.492819 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m18:59:29.499747 [debug] [MainThread]: Command `cli deps` succeeded at 18:59:29.499032 after 1.64 seconds
+[0m18:59:29.501738 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274E050A7A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274E05097B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274E08F1050>]}
+[0m18:59:29.503777 [debug] [MainThread]: Flushing usage events
+[0m18:59:29.596298 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m18:59:29.603135 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m18:59:29.616984 [debug] [MainThread]: Command `cli deps` succeeded at 18:59:29.616278 after 1.64 seconds
+[0m18:59:29.618944 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9EA0A7A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9EA097B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9EBF1050>]}
+[0m18:59:29.621043 [debug] [MainThread]: Flushing usage events
+[0m18:59:29.638291 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7cf075ff-22fb-4987-b2bc-a755e39fd74e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064844EEA0>]}
+[0m18:59:29.788414 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m18:59:29.794398 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m18:59:29.802629 [debug] [MainThread]: Command `cli deps` succeeded at 18:59:29.801893 after 1.62 seconds
+[0m18:59:29.804737 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064980A7A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206498097B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206499F1050>]}
+[0m18:59:29.807439 [debug] [MainThread]: Flushing usage events
+[0m18:59:33.344491 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:59:33.372669 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:59:33.753238 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:59:33.919481 [debug] [MainThread]: An error was encountered while trying to flush usage events
